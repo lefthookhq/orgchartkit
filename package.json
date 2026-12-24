@@ -1,13 +1,27 @@
 {
   "name": "orgchartkit",
-  "version": "0.0.1-preview.0",
+  "version": "0.1.0",
+  "description": "A read-only directory and staffing preview for human and agent teams",
   "private": true,
   "type": "module",
-  "exports": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./chart": "./ui/chart.mjs",
+    "./chart.css": "./ui/chart.css"
+  },
+  "files": [
+    "src",
+    "ui",
+    "example",
+    "test",
+    "README.md"
+  ],
   "engines": {
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test"
-  }
+    "test": "node --test",
+    "start": "node example/serve.mjs"
+  },
+  "license": "MIT"
 }
